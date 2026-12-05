@@ -19,7 +19,7 @@ int main(){
 			largest=arr[i];
 		}
 	}
-	cout<<"Largest element of array: "<<largest<<endl;
-	cout<<"Smallest element of array: "<<smallest<<endl;
+	cout<<"Largest element of Array: "<<largest<<endl;
+	cout<<"Smallest element of Array: "<<smallest<<endl;
 	return 0;
 }
